@@ -10,7 +10,7 @@ The self a person experiences is not a fixed observer. It is an ongoing construc
 - Social psychology: self-perception varies with role, group membership and social context (Markus & Kunda on the working self-concept; Tajfel and Turner on social identity).
 - Contemplative traditions across Buddhist, Advaita and Christian mystical lineages describe the experienced self as a process rather than a fixed entity. These traditions are not interchangeable, but they converge on the observation that identification with a static self produces suffering.
 - Cognitive neuroscience: the default mode network (Raichle et al., 2001, PNAS, 98(2), 676–682) is active when the self is at rest or turning inward; disruptions change the sense of self.
-- Autobiographical memory is reconstructive (Conway and Pleydell-Pearce, 2000, Psychological Review, 107(2), 261–288): memories are rebuilt from fragments each time they are recalled, not retrieved from storage. Both strands converge on the self as active reconstruction.
+- Autobiographical memory is reconstructive (Conway and Pleydell-Pearce, 2000, Psychological Review, 107(2), 261–288): memories are rebuilt from fragments each time they are recalled, not retrieved from storage. 
 
 ## Design implication
 
