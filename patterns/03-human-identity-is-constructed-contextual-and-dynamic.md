@@ -32,4 +32,4 @@ AI systems that personalise to users — recommenders, assistants with memory, a
 
 ---
 
-*License: CC BY 4.0. Cite as* Pattern Commons: Human identity is constructed, contextual and dynamic. *URL to be added when published.*
+*License: CC BY 4.0. Cite as* Pattern Commons: Human identity is constructed, contextual and dynamic.
