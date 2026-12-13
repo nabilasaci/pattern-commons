@@ -33,4 +33,4 @@ AI systems that touch a person's inner life (mental health companions, journalin
 
 ---
 
-*License: CC BY 4.0. Cite as* Pattern Commons: Meaning cannot be outsourced. *URL to be added when published.*
+*License: CC BY 4.0. Cite as* Pattern Commons: Meaning cannot be outsourced.
