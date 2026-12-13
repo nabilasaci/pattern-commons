@@ -16,7 +16,7 @@ AI systems that present information to humans (assistants, decision-support tool
 
 ## Design practice
 
-- Default to batching notifications rather than firing each one in real time.
+- Batch non-urgent updates into predictable intervals by default, and keep time-sensitive, safety-related or user-requested notifications immediate.
 - When an AI assistant returns a response, structure it so the most important information is legible in the first screen without scrolling or expanding.
 - Avoid stacking modal dialogs, confirmation prompts and system messages on top of each other.
 - When the system must interrupt, name the cost: tell the user what task they were on and let them return to it in one click.
