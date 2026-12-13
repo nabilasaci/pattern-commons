@@ -4,7 +4,7 @@ An open repository of cross-disciplinary patterns that researchers, builders and
 
 ## Why this exists
 
-Many AI systems are built on a narrow slice of what humans know about themselves. The disciplines that have spent centuries studying how people think, feel, decide and suffer (cognitive science, neuroscience, philosophy of mind, contemplative traditions, trauma research) sit outside the technical pipeline. The result is technology that often works against the people it claims to serve.
+Many AI systems are built on a narrow slice of what humans know about themselves. The disciplines that have spent centuries studying how people think, feel, decide, and suffer (cognitive science, neuroscience, philosophy of mind, contemplative traditions, trauma research) sit outside the technical pipeline. The result is technology that often works against the people it claims to serve.
 
 The problem is not a shortage of wisdom. It is that this wisdom is fragmented across fields that don't talk to each other, and inaccessible in the form developers and designers work in. This commons is a translation layer.
 
@@ -12,7 +12,7 @@ The problem is not a shortage of wisdom. It is that this wisdom is fragmented ac
 
 Each pattern is a structured bridge from human knowledge into design practice. Every pattern in this repository follows the same five-field format:
 
-- **Principle.** A finding, model or insight from one or more human disciplines, stated plainly.
+- **Principle.** A finding, model, or insight from one or more human disciplines, stated plainly.
 - **Evidence base.** The sources the principle rests on, with citations.
 - **Design implication.** What the principle suggests for people building human-facing systems.
 - **Design practice.** One or more concrete practices that follow from the implication.
@@ -46,4 +46,4 @@ All patterns in this repository are released under [Creative Commons Attribution
 
 ## Status
 
-This is a prototype of a project proposed for the Mozilla Foundation 2027–2028 Fellowship. Three patterns are published as of December 2026: one on attention, one on meaning-making, and one on identity. A target of 10 patterns is set for March 2027, and 50 patterns by the end of the Fellowship year. The prototype patterns have not yet had practitioner review. 
+This is a prototype of a project proposed for the Mozilla Foundation 2027–2028 Fellowship. Three patterns are published as of December 2026: one on attention, one on meaning-making, and one on identity. A target of 10 patterns has been set for March 2027, and additional patterns will be published in early 2027.
