@@ -29,4 +29,4 @@ AI systems that present information to humans (assistants, decision-support tool
 
 ---
 
-*License: CC BY 4.0. Cite as* Pattern Commons: The mind does not experience information neutrally. (https://github.com/nabilasaci/pattern-commons/edit/main/patterns/01-information-is-not-experienced-neutrally.md)
+*License: CC BY 4.0. Cite as* Pattern Commons: The mind does not experience information neutrally. 
