@@ -46,4 +46,4 @@ All patterns in this repository are released under [Creative Commons Attribution
 
 ## Status
 
-This is a prototype of a project proposed for the Mozilla Foundation 2027–2028 Fellowship. Three patterns are published as of December 2026: one on attention, one on meaning-making, and one on identity. A target of 10 patterns has been set for March 2027, and additional patterns will be published in early 2027.
+This is a prototype of a project proposed for the Mozilla Foundation 2027–2028 Fellowship. Three patterns are published as of December 2026: one on attention, one on meaning-making, and one on identity. More patterns will be published in early 2027, with a target of 50 by the end of the Fellowship year.
