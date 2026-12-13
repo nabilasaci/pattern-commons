@@ -24,7 +24,7 @@ AI systems that present information to humans (assistants, decision-support tool
 ## Failure modes
 
 - **Paternalistic over-protection.** Treating every notification as extraneous and hiding information the user needs, which creates a different kind of load (uncertainty and search cost).
-- **Hidden state.** Reducing surface complexity by hiding what the system is doing, which forces the user to carry a mental model of invisible processes.
+- **Hidden state.** Reducing surface complexity by hiding what the system is doing, which leaves the user guessing and holding that uncertainty in their head.
 - **One-size-fits-all pacing.** Assuming every user needs the same density of information, when cognitive capacity varies with fatigue, context and condition.
 
 ---
