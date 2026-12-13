@@ -9,7 +9,8 @@ The self a person experiences is not a fixed observer. It is an ongoing construc
 - McAdams, D. P., & McLean, K. C. (2013). Narrative identity. *Current Directions in Psychological Science*, 22(3), 233–238. McAdams and McLean define narrative identity as the internalised, evolving story that integrates a person's reconstructed past, perceived present and imagined future, and show how the story changes across the life course.
 - Social psychology: self-perception varies with role, group membership and social context (Markus & Kunda on the working self-concept; Tajfel and Turner on social identity).
 - Contemplative traditions across Buddhist, Advaita and Christian mystical lineages describe the experienced self as a process rather than a fixed entity. These traditions are not interchangeable, but they converge on the observation that identification with a static self produces suffering.
-- Cognitive neuroscience: studies on default mode network activity and on the construction of autobiographical memory show the self as an active reconstruction rather than a stored record.
+- Cognitive neuroscience: the default mode network (Raichle et al., 2001, PNAS, 98(2), 676–682) is active when the self is at rest or turning inward; disruptions change the sense of self.
+- Autobiographical memory is reconstructive (Conway and Pleydell-Pearce, 2000, Psychological Review, 107(2), 261–288): memories are rebuilt from fragments each time they are recalled, not retrieved from storage. Both strands converge on the self as active reconstruction.
 
 ## Design implication
 
